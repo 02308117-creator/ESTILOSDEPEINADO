@@ -1,0 +1,130 @@
+/* ============================================== */
+/* ESTILOS GENERALES - DISEÑO ÚNICO Y NUEVO */
+/* ============================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Century Gothic', 'Arial', sans-serif;
+}
+
+body {
+    background-color: #fff9f5; /* Color crema muy suave - nuevo */
+    color: #4b2e2a; /* Color café oscuro - nuevo */
+    display: flex; /* Fundamental para poner el menú al lado */
+}
+
+/* ============================================== */
+/* 📌 MENÚ LATERAL IZQUIERDO (ESTILO DIFERENTE) */
+/* ============================================== */
+.barra-lateral {
+    background-color: #e08e9b; /* Color rosa vieja / salmón - NUEVO COLOR, nunca usado */
+    width: 220px; /* Ancho del menú */
+    height: 100vh; /* Ocupa toda la altura */
+    position: fixed; /* Se queda fijo al bajar */
+    left: 0;
+    top: 0;
+    padding-top: 20px;
+    box-shadow: 5px 0 10px rgba(0, 0, 0, 0.1); /* Sombra derecha */
+}
+
+/* LOGO MUY GRANDE COMO PEDISTE */
+.espacio-logo {
+    text-align: center;
+    margin-bottom: 35px;
+    border-bottom: 3px solid #f1c4cd;
+    padding-bottom: 20px;
+}
+
+.logo-grande {
+    width: 170px; /* 🚀 Tamaño MUY GRANDE, distinto a los otros */
+    height: auto;
+    border-radius: 10px;
+    background-color: white;
+    padding: 8px;
+}
+
+/* ENLACES DE NAVEGACIÓN */
+.menu-navegacion ul {
+    list-style: none;
+    padding: 0 10px;
+}
+
+.menu-navegacion a {
+    display: block;
+    background-color: #d17082;
+    color: white;
+    text-decoration: none;
+    padding: 14px 12px;
+    margin-bottom: 12px;
+    border-radius: 12px 0px 0px 12px; /* Bordes redondos solo a la izquierda - forma ÚNICA */
+    font-size: 17px;
+    transition: 0.4s;
+    border-right: 4px solid #9e4a5a;
+}
+
+/* Efecto al pasar el mouse */
+.menu-navegacion a:hover {
+    background-color: #f1c4cd;
+    color: #4b2e2a;
+    padding-left: 20px;
+}
+
+/* Estilo de la página ACTIVA (donde estás) */
+.menu-navegacion a.activo {
+    background-color: #f6e05e; /* Color amarillo pastel - resalta mucho */
+    color: #4b2e2a;
+    font-weight: bold;
+    border-right: 4px solid #e6b800;
+}
+
+/* ============================================== */
+/* 📄 CONTENIDO PRINCIPAL A LA DERECHA */
+/* ============================================== */
+.zona-contenido {
+    margin-left: 220px; /* Deja espacio al menú izquierdo */
+    width: 100%;
+}
+
+/* CABECERA PRINCIPAL */
+.encabezado-principal {
+    background: linear-gradient(45deg, #ed8ea0, #f6c5d0); /* Degradado nuevo */
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 5px dashed #d17082; /* Borde punteado, estilo diferente */
+}
+
+.encabezado-principal h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    text-shadow: 2px 2px 3px rgba(0,0,0,0.1);
+}
+
+.encabezado-principal p {
+    font-size: 17px;
+    font-style: italic;
+}
+
+/* ============================================== */
+/* SECCIONES Y TEXTO */
+/* ============================================== */
+.contenido-pagina {
+    padding: 30px 40px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+h2 {
+    color: #b05466;
+    font-size: 25px;
+    margin: 25px 0 15px;
+    border-bottom: 2px solid #f1c4cd;
+    padding-bottom: 5px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom
